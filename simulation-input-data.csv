@@ -1,0 +1,181 @@
+﻿Naam voedselbank;Regio;Monden;Avg CE;Min CE;Max CE
+Haaglanden;Haaglanden;3570;23;21;25
+West-Friesland;Noord Holland;367;10;4;17
+Ridderkerk;Rotterdam;500;17;8;25
+Barendrecht;Rotterdam;268;19;19;19
+Oldambt;Groningen;468;19;14;25
+Voorne aan Zee (vmlg Hellevoetsluis en Brielle);Rotterdam;425;19;13;22
+Aalsmeer;Noord Holland;39;20;18;20
+Weststellingwerf;Friesland;186;20;17;23
+Langedijk;Noord Holland;219;21;20;25
+Leeuwarden;Friesland;958;21;18;22
+Lemsterland (Lemmer);Friesland;32;21;15;36
+Maassluis;Rotterdam;1148;21;18;23
+Zevenaar;Arnhem;256;21;16;26
+Oost Twente (Oldenzaal);Salland Twente;362;22;15;35
+Zeeuws-Vlaanderen (Terneuzen);Brabant Zeeland;1185;22;16;28
+Groesbeek e.o.;Arnhem;493;23;19;26
+Alblasserdam;Rotterdam;381;25;25;25
+Alkmaar;Noord Holland;520;25;25;25
+Amsterdam;Noord Holland;4470;25;25;25
+Diemen;Noord Holland;228;25;25;25
+Doetinchem;Arnhem;380;25;25;25
+Druten;Arnhem;328;25;20;30
+Noordwijk/Noordwijkerhout;Haaglanden;147;25;25;25
+Opsterland;Friesland;180;25;25;25
+Oudewater;Rotterdam;84;25;25;25
+Rotterdam;Rotterdam;3558;25;25;25
+Vlaardingen;Rotterdam;400;25;21;28
+Utrecht;Rotterdam;2010;26;10;30
+Nijkerk;Arnhem;191;26;26;26
+Zeewolde (Kostmand);Noord Holland;164;26;25;27
+Leiden;Haaglanden;1238;27;24;29
+Valkenswaard;Brabant Zeeland;50;27;26;28
+Wassenaar;Haaglanden;150;27;22;30
+Limburg-Noord (Venray);Limburg;271;28;26;30
+Venlo;Limburg;671;28;25;31
+Zaanstreek;Noord Holland;382;28;23;32
+Heerenveen;Friesland;501;29;26;31
+Neder-Veluwe;Arnhem;508;29;28;30
+Steenwijkerland;Drenthe+;236;29;25;34
+Dantumadiel;Friesland;159;30;28;30
+Hillegom;Haaglanden;110;30;29;32
+Katwijk;Haaglanden;374;30;30;30
+Midden-Groningen (Hogezand);Groningen;432;30;30;30
+Noordoost-Overijssel (Hardenberg);Drenthe+;360;30;30;30
+Nuenen;Brabant Zeeland;65;30;30;30
+Stichtse Vecht (Maarssen);Rotterdam;304;30;30;30
+Teylingen;Haaglanden;50;30;30;30
+Eemsdelta;Groningen;345;31;28;34
+Krimpen aan den Ijssel;Rotterdam;316;31;30;32
+Leidschendam Voorburg;Haaglanden;445;31;30;32
+Schiedam;Rotterdam;307;31;29;34
+Walcheren;Brabant Zeeland;972;31;24;36
+Westland;Haaglanden;506;31;26;35
+Woerden;Rotterdam;524;31;30;32
+Amstelveen;Noord Holland;438;32;26;40
+Arnhem;Arnhem;2174;32;16;55
+Ede;Arnhem;731;32;10;42
+Gorinchem;Rotterdam;354;32;31;32
+Limburg-Zuid (Landgraaf);Limburg;826;32;28;35
+Hoeksche Waard;Rotterdam;682;33;25;35
+Utrechtse Heuvelrug;Arnhem;196;33;32;35
+Zwijndrecht;Rotterdam;386;33;30;36
+Apeldoorn;Arnhem;915;34;30;40
+De Bilt;Arnhem;535;34;30;40
+Veldhoven;Brabant Zeeland;490;34;30;45
+Westerkwartier;Groningen;304;34;32;35
+Altena;Brabant Zeeland;380;35;35;35
+Capelle aan den Ijssel;Rotterdam;310;35;33;35
+Den Helder;Noord Holland;186;35;35;35
+Dongeradeel/Dokkum;Friesland;215;35;33;35
+Harderwijk Ermelo Putten;Arnhem;362;35;35;35
+Hellendoorn;Salland Twente;169;35;35;35
+Vianen;Rotterdam;98;35;30;40
+Kromme Rijn (Wijk bij Duurstede);Arnhem;54;36;32;39
+Lansingerland;Rotterdam;257;36;32;40
+Twenterand;Salland Twente;286;36;35;38
+Veenendaal;Arnhem;276;36;34;38
+Achtkarspelen;Friesland;175;37;35;38
+Montferland;Arnhem;250;37;35;40
+Breda;Brabant Zeeland;998;38;34;40
+Hart van Drenthe;Drenthe+;1179;38;34;43
+Vaassen / Epe / Heerde;Salland Twente;281;38;16;51
+Waalwijk;Brabant Zeeland;215;38;32;43
+Gouda;Rotterdam;817;39;36;44
+Raalte;Salland Twente;506;39;32;45
+Utjouwer (Joure);Friesland;129;39;31;42
+Zutphen;Salland Twente;585;39;36;40
+Etten-Leur;Brabant Zeeland;338;40;34;56
+Geldrop-Mierlo;Brabant Zeeland;128;40;40;40
+IJmond Noord;Noord Holland;400;40;36;43
+Westelijke Mijnstreek;Limburg;495;40;34;45
+Enschede;Salland Twente;961;41;36;44
+Kampen;Drenthe+;572;41;40;42
+Loon op Zand;Brabant Zeeland;50;41;36;48
+Noordenveld;Groningen;70;41;29;48
+Sneek-Wymbritseradiel;Friesland;123;41;36;46
+Bommelerwaard (Zaltbommel);Arnhem;220;42;38;47
+Harlingen/Franeker (Helpende Hand);Friesland;509;42;15;65
+Montfoort/Linschoten;Rotterdam;86;42;40;46
+Sliedrecht;Rotterdam;377;42;34;61
+Spijkenisse;Rotterdam;326;42;36;45
+Tietjerksteradeel;Friesland;43;42;30;50
+Uithoorn-De Kwakel;Noord Holland;230;42;36;51
+Bolsward;Friesland;40;43;28;55
+Moerdijk;Brabant Zeeland;98;43;42;45
+Smallingerland (Drachten);Friesland;363;43;37;54
+Zuidwest-Drenthe;Drenthe+;737;43;40;50
+IJssel en Lek;Rotterdam;173;44;38;54
+Kop van Noord (Anna Paulowna);Noord Holland;247;44;40;46
+Zuidoost Drenthe (Emmen);Drenthe+;1155;44;22;53
+Gooi en omstreken;Noord Holland;792;45;45;45
+Nieuwegein-Ijsselstein;Rotterdam;173;45;35;80
+Peel en Maas;Limburg;100;45;45;45
+Gemeente Groningen;Groningen;1221;46;43;51
+Delft;Haaglanden;505;47;47;47
+Best;Brabant Zeeland;201;48;45;50
+Dongen;Brabant Zeeland;210;48;40;55
+Deventer;Salland Twente;764;49;35;78
+Deurne;Brabant Zeeland;245;50;47;53
+Weert;Limburg;324;50;38;61
+Dordrecht;Rotterdam;739;51;35;75
+Houten;Arnhem;107;51;48;55
+Midden-Limburg (Roermond);Limburg;661;51;38;62
+Losser;Salland Twente;74;54;38;83
+Zwartewaterland;Drenthe+;96;55;36;85
+Kollumerland;Friesland;129;57;40;66
+Rijssen-Holten;Salland Twente;74;58;50;65
+Giessenlanden-Zederik;Rotterdam;235;59;45;88
+Tilburg;Brabant Zeeland;1736;60;60;60
+KBEN;Haaglanden;278;61;42;128
+Almere;Noord Holland;1055;63;55;70
+Elburg-Oldebroek;Arnhem;108;63;44;84
+Hardinxveld-Giessendam;Rotterdam;63;63;47;70
+Oss;Brabant Zeeland;796;65;53;76
+Boxtel;Brabant Zeeland;381;72;62;85
+Velsen;Noord Holland;127;73;70;80
+Bergeijk;Brabant Zeeland;29;76;60;92
+Het Hogeland;Groningen;213;88;85;95
+Aalst-Waalre;Brabant Zeeland;110;90;75;99
+Almelo;Salland Twente;435;68;66;70
+Alphen a/d Rijn;Haaglanden;739;33;31;35
+Amersfoort;Arnhem;2362;58;56;60
+Bevelanden;Brabant Zeeland;564;18;16;20
+Bladel;Brabant Zeeland;150;18;16;20
+De Baronie (Oosterhout);Brabant Zeeland;250;43;41;45
+De Ronde Venen;Rotterdam;182;23;21;25
+Den Bosch;Brabant Zeeland;1492;58;56;60
+Dronten (Biddinghuizen Dronten Swifterbant);Drenthe+;392;38;36;40
+Eindhoven;Brabant Zeeland;1305;23;21;25
+Gilze-Rijen;Brabant Zeeland;203;23;21;25
+Goed Ontmoet (Bergen op Zoom);Brabant Zeeland;1316;43;41;45
+Haarlem;Noord Holland;314;28;26;30
+Haarlemmermeer;Noord Holland;1200;33;31;35
+Hendrik-Ido-Ambacht;Rotterdam;178;28;26;30
+Land van Cuijk;Brabant Zeeland;53;23;21;25
+Lelystad;Noord Holland;720;28;26;30
+Leusden;Arnhem;233;38;36;40
+Lisse;Haaglanden;61;28;26;30
+Maastricht;Limburg;510;23;21;25
+Midden Twente (Hengelo);Salland Twente;456;53;51;55
+Nijmegen & Overbetuwe;Arnhem;1859;33;31;35
+Noordoostpolder;Drenthe+;240;33;31;35
+Oost-Achterhoek;Arnhem;742;33;31;35
+Ooststellingwerf;Friesland;110;33;31;35
+Papendrecht;Rotterdam;246;68;66;70
+Purmerend;Noord Holland;218;38;36;40
+Rivierenland (Tiel);Arnhem;137;23;21;25
+Schiermonnikoog;Friesland;5;8;6;10
+Schouwen Duiveland;Brabant Zeeland;195;48;46;50
+Stadswolde;Groningen;564;33;31;35
+Texel;Noord Holland;81;8;6;10
+Veendam e.o.;Groningen;103;38;36;40
+Veghel;Brabant Zeeland;80;33;31;35
+Vijfheerenlanden locatie Leerdam;Rotterdam;161;58;56;60
+Voorschoten;Haaglanden;30;43;41;45
+Wijchen & Beuningen;Arnhem;573;33;31;35
+Zeist;Arnhem;416;33;31;35
+Zuidplas;Rotterdam;168;28;26;30
+Zuidwest Friesland;Friesland;155;78;76;80
+Zwolle;Drenthe+;654;38;36;40
